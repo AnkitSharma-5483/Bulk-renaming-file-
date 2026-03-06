@@ -6,8 +6,8 @@ The script scans the directory, finds filenames containing a target word, and re
 
 Example:
 
-ankit_notes.txt  →  harry_notes.txt
-ankit_project.js →  harry_project.js
+replaceThis_notes.txt  →  replaceWith_notes.txt
+replaceThis_project.js →  replaceWith_project.js
 
 🚀 Features
 
@@ -40,11 +40,6 @@ node index.js
 ⚙️ Configuration
 
 Edit these variables in the script:
-
-const replaceThis = "ankit";
-const replaceWith = "harry";
-const preview = false;
-
 
 replaceThis → word to find
 
